@@ -1,16 +1,21 @@
-* [Gambio EN documentation](https://github.com/yacoubasam/testforwiki/wiki/)
+* [Gambio EN documentation 2](https://github.com/yacoubasam/testforwiki/wiki/)
   * [About Mollie payments](https://github.com/yacoubasam/testforwiki/wiki/about-mollie-payments)
   * [Create a Mollie account](https://github.com/yacoubasam/testforwiki/wiki/create-a-mollie-account)
   * [Install Mollie](https://github.com/yacoubasam/testforwiki/wiki/install-mollie)
-  * [Set up API keys](https://github.com/yacoubasam/testforwiki/wiki/set-up-api-keys)
-  * [Introduction](https://github.com/yacoubasam/testforwiki/wiki/introduction)
-  * [About Apple Pay](https://github.com/yacoubasam/testforwiki/wiki/about-apple-pay)
-  * [Install Apple Pay](https://github.com/yacoubasam/testforwiki/wiki/install-apple-pay)
-  * [Configure Apple Pay](https://github.com/yacoubasam/testforwiki/wiki/configure-apple-pay)
-  * [About iDEAL](https://github.com/yacoubasam/testforwiki/wiki/about-ideal)
-  * [Install iDEAL](https://github.com/yacoubasam/testforwiki/wiki/install-ideal)
-  * [Configure iDEAL](https://github.com/yacoubasam/testforwiki/wiki/configure-ideal)
-  * [Change Mollie status mappings](https://github.com/yacoubasam/testforwiki/wiki/change-mollie-status-mappings)
+  * Connect to Mollie
+    * [Set up API keys](https://github.com/yacoubasam/testforwiki/wiki/set-up-api-keys)
+  * Configure Mollie
+    * Enable Mollie payment methods
+      * [Introduction](https://github.com/yacoubasam/testforwiki/wiki/introduction)
+      * Enable Apple Pay
+        * [About Apple Pay](https://github.com/yacoubasam/testforwiki/wiki/about-apple-pay)
+        * [Install Apple Pay](https://github.com/yacoubasam/testforwiki/wiki/install-apple-pay)
+        * [Configure Apple Pay](https://github.com/yacoubasam/testforwiki/wiki/configure-apple-pay)
+      * Enable iDEAL
+        * [About iDEAL](https://github.com/yacoubasam/testforwiki/wiki/about-ideal)
+        * [Install iDEAL](https://github.com/yacoubasam/testforwiki/wiki/install-ideal)
+        * [Configure iDEAL](https://github.com/yacoubasam/testforwiki/wiki/configure-ideal)
+    * [Change Mollie status mappings](https://github.com/yacoubasam/testforwiki/wiki/change-mollie-status-mappings)
   * [Test Mollie end to end](https://github.com/yacoubasam/testforwiki/wiki/test-mollie-end-to-end)
   * [Get Mollie notifications in test](https://github.com/yacoubasam/testforwiki/wiki/get-mollie-notifications-in-test)
   * [Go live with Mollie](https://github.com/yacoubasam/testforwiki/wiki/go-live-with-mollie)
