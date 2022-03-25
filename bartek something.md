@@ -1,4 +1,4 @@
-**Test for Bolt in short description**
+***Test for Bolt in short description***
 
 Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit
 
